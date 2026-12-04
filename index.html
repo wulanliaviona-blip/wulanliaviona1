@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lamborghini | Luxury Performance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVIGATION -->
+<nav class="navbar">
+
+    <div class="logo">LAMBORGHINI</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#gallery">GALLERY</a></li>
+        <li><a href="#experience">EXPERIENCE</a></li>
+        <li><a href="#collection">COLLECTION</a></li>
+        <li><a href="#specifications">SPECIFICATIONS</a></li>
+    </ul>
+
+</nav>
+
+  <!-- LOADING SCREEN -->
+  <div class="loader" id="loader">
+    <div class="shield">L</div>
+    <h2>LAMBORGHINI</h2>
+    <p id="loadingText">AWAKENING THE BEAST</p>
+    <div class="loading-line">
+      <span id="loadingBar"></span>
+    </div>
+    <div class="percentage" id="percentage">00%</div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header>
+    <a href="#home" class="logo">
+      <span class="logo-icon">L</span>
+      <span>LAMBORGHINI<small>BEYOND THE LIMITS</small></span>
+    </a>
+
+    <button class="menu-button" id="menuButton">☰</button>
+
+    <nav id="navigation">
+      <a href="#home">HOME</a>
+      <a href="#models">MODELS</a>
+      <a href="#story">EXPERIENCE</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+
+    <video class="background-video"
+           id="backgroundVideo"
+           autoplay
+           muted
+           loop
+           playsinline>
+        <source src="video lamborghini.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>BEYOND THE LIMIT.</h1>
+        <p>EXPERIENCE THE POWER OF LAMBORGHINI</p>
+    </div>
+
+</section>
+    <div class="hero-content">
+      <p class="subtitle">AUTOMOBILI LAMBORGHINI</p>
+
+      <h1>
+        BEYOND<br>
+        <span>THE LIMIT.</span>
+      </h1>
+
+      <p class="description">
+        Experience the extraordinary.
+        Where power meets perfection and
+        every journey becomes legendary.
+      </p>
+
+      <a href="#models" class="gold-button">
+        <img src="revuelto.1.jpg"
+        EXPLORE COLLECTION ↗
+      </a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>SCROLL TO EXPLORE ↓</span>
+      <span>01 / 05</span>
+      <span>PURE ADRENALINE</span>
+    </div>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>FEARLESS BY DESIGN ✦</span>
+        <span>BUILT TO BE UNFORGETTABLE ✦</span>
+        <span>POWER IS AN ATTITUDE ✦</span>
+        <span>FEARLESS BY DESIGN ✦</span>
+        <span>BUILT TO BE UNFORGETTABLE ✦</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- MODEL COLLECTION -->
+  <!-- MODEL COLLECTION -->
+  <section class="models" id="models">
+
+    <div class="section-title">
+      <p>THE COLLECTION</p>
+      <h2>CHOOSE YOUR <span>BEAST.</span></h2>
+    </div>
+
+    <div class="model-buttons">
+      <button onclick="showCar('revuelto')">REVUELTO</button>
+      <button onclick="showCar('temerario')">TEMERARIO</button>
+      <button onclick="showCar('urus')">URUS</button>
+      <button onclick="showCar('huracan')">HURACÁN</button>
+      <button onclick="showCar('aventador')">AVENTADOR</button>
+    </div>
+
+    <div class="car-display">
+      <div class="car-image" id="carImage">
+        <span class="car-watermark" id="carWatermark">REVUELTO</span>
+      </div>
+
+      <div class="car-info">
+        <p id="carCategory">HYBRID SUPERCAR</p>
+        <h2 id="carName">REVUELTO</h2>
+
+        <p id="carDescription">
+          The new era of Lamborghini performance.
+          Experience extraordinary power and design.
+        </p>
+
+        <div class="car-specs">
+          <div>
+            <strong id="power">1,015</strong>
+            <small>MAX POWER CV</small>
+          </div>
+          <div>
+            <strong id="speed">350</strong>
+            <small>TOP SPEED KM/H</small>
+          </div>
+          <div>
+            <strong id="acceleration">2.5</strong>
+            <small>0-100 KM/H</small>
+          </div>
+        </div>
+
+        <a href="https://www.lamborghini.com/" target="_blank" class="detail-button">
+          DISCOVER MORE ↗
+        </a>
+      </div>
+    </div>
+  </section>
+  </section>
+  <!-- SPECIFICATIONS -->
+<section class="specifications" id="specifications">
+
+    <div class="spec-heading">
+        <span>ENGINEERED TO PERFECTION</span>
+        <h2>BUILT FOR EXTREMES</h2>
+        <p>POWER. SPEED. PRECISION.</p>
+    </div>
+
+    <div class="spec-container">
+
+        <div class="spec-box">
+            <h3>POWER</h3>
+            <h2>1015 HP</h2>
+            <p>EXTRAORDINARY PERFORMANCE</p>
+        </div>
+
+        <div class="spec-box">
+            <h3>TOP SPEED</h3>
+            <h2>350 KM/H</h2>
+            <p>BUILT FOR EXTREME SPEED</p>
+        </div>
+
+        <div class="spec-box">
+            <h3>ACCELERATION</h3>
+            <h2>2.5 SEC</h2>
+            <p>0-100 KM/H</p>
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- BRAND EXPERIENCE -->
+  <section class="story" id="story">
+    <div class="story-content">
+      <p>THE LAMBORGHINI DNA</p>
+      <h2>NOT MADE TO<br>BLEND <span>IN.</span></h2>
+      <p>
+        Designed to be different. Engineered to push boundaries.
+        Every Lamborghini represents courage, innovation,
+        and extraordinary performance.
+      </p>
+    </div>
+  <section class="gallery" id="gallery">
+
+    <div class="gallery-title">
+        <span>DISCOVER THE COLLECTION</span>
+        <h2>EXPERIENCE GALLERY</h2>
+        <p>THE ART OF SPEED AND PERFECTION</p>
+    </div>
+
+    <div class="gallery-container">
+
+        <div class="gallery-card">
+            <img src="avantador.1.jpg" alt="Lamborghini Aventador">
+            <h3>AVENTADOR</h3>
+            <p>PURE POWER. PURE PASSION.</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="huracan.2.jpg" alt="Lamborghini Huracan">
+            <h3>HURACAN</h3>
+            <p>DESIGNED TO EXCITE.</p>
+        </div>
+
+        <div class="gallery-card">
+            <img src="urus.3.jpg" alt="Lamborghini Urus">
+            <h3>URUS</h3>
+            <p>UNLEASH THE POWER.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- LAMBORGHINI EXPERIENCE -->
+<section class="experience" id="experience">
+
+    <div class="experience-content">
+        <span>THE ART OF AUTOMOTIVE</span>
+
+        <h2>FEEL THE<br>
+        UNSTOPPABLE POWER.</h2>
+
+        <p>
+            Lamborghini is more than a supercar.
+            It is a symbol of innovation, passion,
+            luxury and extraordinary performance.
+        </p>
+
+        <a href="#collection" class="experience-btn">
+            DISCOVER MORE
+        </a>
+    </div>
+
+    <div class="experience-image">
+        <img src="revuelto.1.jpg" alt="Lamborghini Experience">
+    </div>
+
+</section>
+<!-- LAMBORGHINI COLLECTION -->
+<section class="collection" id="collection">
+
+    <div class="collection-heading">
+        <span>EXCLUSIVE SUPERCARS</span>
+        <h2>OUR COLLECTION</h2>
+        <p>DISCOVER THE EXTRAORDINARY MACHINES</p>
+    </div>
+
+    <div class="collection-grid">
+
+        <div class="car-card">
+            <img src="revuelto.1.jpg" alt="Lamborghini Revuelto">
+            <div class="car-info">
+                <h3>REVUELTO</h3>
+                <p>THE NEW ERA OF HYBRID POWER</p>
+                <a href="#home">EXPLORE MORE →</a>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="huracan.2.jpg" alt="Lamborghini Huracan">
+            <div class="car-info">
+                <h3>HURACÁN</h3>
+                <p>PURE DRIVING EMOTION</p>
+                <a href="#home">EXPLORE MORE →</a>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="urus.3.jpg" alt="Lamborghini Urus">
+            <div class="car-info">
+                <h3>URUS</h3>
+                <p>THE POWER OF SUPER SUV</p>
+                <a href="#home">EXPLORE MORE →</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p>YOUR NEXT CHAPTER</p>
+    <h2>MAKE EVERY<br>ARRIVAL <span>ICONIC.</span></h2>
+    <a href="https://www.lamborghini.com/" target="_blank">
+      VISIT OFFICIAL WEBSITE ↗
+    </a>
+  </section>
+  <!-- FINAL EXPERIENCE -->
+<section class="final-experience" id="final">
+
+    <div class="final-content">
+
+        <span>THE WORLD OF LAMBORGHINI</span>
+
+        <h1>DARE TO<br>BE DIFFERENT.</h1>
+
+        <p>
+            NOT JUST A CAR.
+            IT'S A STATEMENT OF POWER.
+        </p>
+
+        <a href="#home" class="final-btn">
+            BACK TO THE TOP
+        </a>
+
+    </div>
+
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+
+    <h2>LAMBORGHINI</h2>
+
+    <p>DRIVING THE FUTURE OF PERFORMANCE.</p>
+
+    <div class="footer-line"></div>
+
+    <p class="copyright">
+        © 2026 LAMBORGHINI EXPERIENCE.
+        ALL RIGHTS RESERVED.
+    </p>
+
+</footer>
+<nav class="navbar">
+    <!-- Kode navigasi kamu -->
+</nav>
+
+<section class="hero" id="home">
+    <!-- Video dan tulisan HOME -->
+</section>
+
+<div class="marquee">
+    <div class="marquee-track">
+        <span>LAMBORGHINI ✦ PURE POWER ✦ SPEED ✦ LUXURY ✦</span>
+        <span>LAMBORGHINI ✦ PURE POWER ✦ SPEED ✦ LUXURY ✦</span>
+    </div>
+</div>
+
+  <footer>
+    <h3>LAMBORGHINI</h3>
+    <p>DESIGNED FOR THE BOLD · 2026</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
